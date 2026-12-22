@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "axios": "^1.23.0",
+    "lucide-react": "^1.95.0",
+    "tailwindcss": "^4.3.5"
+  }
+}
